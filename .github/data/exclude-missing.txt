@@ -14,3 +14,7 @@
             arch: loongarch64
           - release: "nt10.0-043-2555"
             arch: armv7
+          - release: "nt10.0-043-2555"
+            arch: powerpc
+          - release: "nt10.0-043-2555"
+            arch: alpha
